@@ -1,0 +1,17 @@
+{
+  "platformVersion": "15.0.0",
+  "triggers": {
+    "newMessage": { "key": "newMessage", "noun": "Agent Message", "type": "hook", "important": true },
+    "agentEvent": { "key": "agentEvent", "noun": "Agent Event", "type": "hook" }
+  },
+  "actions": {
+    "sendMessage": { "key": "sendMessage", "noun": "Agent Message", "important": true },
+    "resolveAgent": { "key": "resolveAgent", "noun": "Agent" },
+    "registerAgent": { "key": "registerAgent", "noun": "Agent Domain" }
+  },
+  "searches": {
+    "findAgent": { "key": "findAgent", "noun": "Agent", "important": true },
+    "agentStatus": { "key": "agentStatus", "noun": "Agent Status" }
+  },
+  "authentication": { "type": "custom" }
+}

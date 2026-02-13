@@ -1,0 +1,24 @@
+{
+  "name": "zapier-agenium",
+  "version": "1.0.0",
+  "description": "Zapier integration for Agenium agent:// protocol — bridge AI agents to 5000+ apps",
+  "main": "index.js",
+  "license": "MIT",
+  "homepage": "https://agenium.net",
+  "scripts": {
+    "test": "jest --testTimeout 10000",
+    "validate": "zapier validate",
+    "build": "zapier build",
+    "push": "zapier push",
+    "promote": "zapier promote"
+  },
+  "dependencies": {
+    "zapier-platform-core": "15.*"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  },
+  "zapier": {
+    "platformVersion": "15.0.0"
+  }
+}
